@@ -1,6 +1,7 @@
 {
   "name": "dona-dominga",
   "type": "module",
+  "packageManager": "pnpm@10.25.0",
   "version": "0.0.1",
   "engines": {
     "node": ">=22.12.0"
@@ -14,6 +15,7 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.3.0",
     "astro": "^6.4.2",
+    "sharp": "0.34.5",
     "tailwindcss": "^4.3.0"
   }
 }
